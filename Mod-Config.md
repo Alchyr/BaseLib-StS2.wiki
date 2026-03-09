@@ -16,6 +16,8 @@ These config values are saved locally to `%localappdata%/.basemod` on Windows. W
 
 ## Config UI
 
+The config can be found in game Settings -> Mod Settings -> Click a mod -> Gear button on top right. The button will not be visible if a mod does not have a config.
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/113b26e3-9ebe-4c5d-afd4-72dcc31b04cf" />
 
 If you do not use `SimpleModConfig`, you will need to override `SetupConfigUI`. This method receives a `Control`, and must set up the UI to be displayed by adding it as a child/children of this `Control`.
