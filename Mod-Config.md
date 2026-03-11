@@ -12,7 +12,7 @@ Lastly, register the config. This is done in your main mod file's initializer, p
 
 <img width="429" height="56" alt="image" src="https://github.com/user-attachments/assets/f80d9b7c-0862-4f71-a170-bf6ef71407e8" />
 
-These config values are saved locally to `%localappdata%/.basemod` on Windows. While it is intended to work on other operating systems, this has not yet been tested.
+These config values are saved locally to `%localappdata%/.baselib` on Windows. While it is intended to work on other operating systems, this has not yet been tested.
 
 ## Localization
 
