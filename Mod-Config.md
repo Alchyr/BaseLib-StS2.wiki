@@ -22,4 +22,4 @@ The config can be found in game Settings -> Mod Settings -> Click a mod -> Gear 
 
 If you do not use `SimpleModConfig`, you will need to override `SetupConfigUI`. This method receives a `Control`, and must set up the UI to be displayed by adding it as a child/children of this `Control`.
 
-SimpleModConfig currently only supports `bool` values. This should be changed relatively soon.
+SimpleModConfig currently only supports `bool` and `enum` values. This should be changed relatively soon.
