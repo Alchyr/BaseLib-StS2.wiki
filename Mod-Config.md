@@ -14,6 +14,10 @@ Lastly, register the config. This is done in your main mod file's initializer, p
 
 These config values are saved locally to `%localappdata%/.basemod` on Windows. While it is intended to work on other operating systems, this has not yet been tested.
 
+## Localization
+
+Add detail - entries in `settings_ui.json`, key `MOD-PROPERTY_NAME.title`
+
 ## Config UI
 
 The config can be found in game Settings -> Mod Settings -> Click a mod -> Gear button on top right. The button will not be visible if a mod does not have a config.
