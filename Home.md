@@ -1,4 +1,4 @@
-Welcome to the BaseLib-StS2 wiki!
+Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/).
 
 List of features (that need documenting)
 
