@@ -1,13 +1,28 @@
-Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/).
+Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
-List of features (that need documenting)
+Changelog
 
-* Load assets from custom paths for CustomModel classes
-* Automatic ID prefixing of classes inheriting from the provided CustomModel classes
-* GeneratedNodePool - add to NodePool nodes generated through code
-* PoolAttribute - apply to a class inheriting from CustomCard/Potion/RelicModel to add it to a pool
-* SpireField (ConditionalWeakTable wrapper)
-* Custom Enums (and keywords)
-* Dynamic Var localization
-* Async method patching utility
-* Persist
+
+
+v0.1.6
+ - Custom enum generation is sorted for consistent ordering for multiplayer compatibility
+
+v0.1.5
+ - Added [mod interop](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/mod-interop.html)
+
+[v0.1.4](https://github.com/Alchyr/BaseLib-StS2/pull/40)
+ - Mod configuration fixes/features (https://github.com/Alchyr/BaseLib-StS2/pull/41)
+ - Add ICustomPowerModel interface to be used with basegame classes that inherit from PowerModel
+ - Additive and multiplicative heal modifier hooks
+ - Godot AnimationPlayer support for NCreatureVisuals
+ - Self-applied turn based debuffs will decay on the same turn if they were applied by a CustomModel
+
+v0.1.3
+ - Custom ancient dialogues
+ - Helper for energy in card text/icons
+ - Refund and Exhaustive keywords
+
+v0.1.1
+ - Auto-add card text keywords (Add `KeywordProperties` annotation on a custom keyword along with the `CustomEnum` annotation)
+
+Older changes not logged.
