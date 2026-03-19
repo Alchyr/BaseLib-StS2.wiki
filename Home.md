@@ -6,7 +6,6 @@ v0.1.8
  - Fix error with relic ui addition code
  - `showlogs` console command to open log window
  - Properties marked with [SavedProperty] will automatically be registered to function properly
-
  - Mod config save/load reworked
  - Mod config hovertips and other fixes
 
