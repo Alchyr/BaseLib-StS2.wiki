@@ -1,8 +1,11 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
-Changelog
+### Changelog
 
-
+v0.1.7
+ - Missing localization keys will generate a log warning instead of crashing.
+ - Cards, relics, and potions can implement `ICustomUiModel` to add custom UI.
+ - Dynamic variable `WithTooltip` method can now receive any desired localization key.
 
 v0.1.6
  - Custom enum generation is sorted for consistent ordering for multiplayer compatibility
