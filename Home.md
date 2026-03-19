@@ -2,6 +2,14 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
 
+v0.1.8
+ - Fix error with relic ui addition code
+ - `showlogs` console command to open log window
+ - Properties marked with [SavedProperty] will automatically be registered to function properly
+
+ - Mod config save/load reworked
+ - Mod config hovertips and other fixes
+
 v0.1.7
  - Missing localization keys will generate a log warning instead of crashing.
  - Cards, relics, and potions can implement `ICustomUiModel` to add custom UI.
