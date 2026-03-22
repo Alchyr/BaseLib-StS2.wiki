@@ -2,6 +2,13 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
 
+v0.1.9
+ - More mod config work by exscape, looks very nice now
+ - Another small patch for character compatibility with epoch code
+ - Added method in GodotUtils to generate NCreatureVisuals from a png
+ - Added `ConstructedCardModel` as an alternative way to define cards (can be used as base instead of `CustomCardModel`)
+ - Godot AnimationPlayer used for visuals will have animation stopped before trying to play it again on animation trigger
+
 v0.1.8
  - Fix error with relic ui addition code
  - `showlogs` console command to open log window
