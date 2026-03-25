@@ -1,6 +1,12 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v0.2.0
+ - Rewrite node gen into NodeFactory
+ - Energy orb factory
+ - CustomOrbModel
+ - showlog polish
+ - More config improvements
 
 v0.1.9
  - More mod config work by exscape, looks very nice now
