@@ -1,6 +1,12 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+V0.2.1
+ - Compatibility for beta branch update.
+ - CommonActions.CardAttack will use CalculatedDamageVar if it exists
+ - SavedProperty checker will use GetProperties instead of GetDeclaredProperties and adjusted warning
+log and config improvements
+
 v0.2.0
  - Rewrite node gen into NodeFactory
  - Energy orb factory
