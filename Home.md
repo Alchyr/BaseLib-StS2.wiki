@@ -4,7 +4,7 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 v0.2.2
 - log window scaling/zoom, ultrawide/hidpi
 - SavedSpireField
-- ILocalizationProvider allows models to provide localization in code
+- ILocalizationProvider allows models to provide localization in code - needs update to analyzer to not complain about classes that do this
 - log window improvements
 - mod config improvements
 - fix custom asset path loading and ANY loc loading for CustomAncientModel
