@@ -1,7 +1,19 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
-V0.2.1
+v0.2.2
+- log window scaling/zoom, ultrawide/hidpi
+- SavedSpireField
+- ILocalizationProvider allows models to provide localization in code
+- log window improvements
+- mod config improvements
+- fix custom asset path loading and ANY loc loading for CustomAncientModel
+- Use custom portrait for portrait as well as png portrait
+- semi-automated scene conversions; scenes registered to be converted to a specific type will automatically be converted when instantiated
+- add NMerchantCharacter conversion, supports same animations as NCreatureVisuals
+- CustomTemporaryPower/CustomTemporaryPowerWrapper
+
+v0.2.1
  - Compatibility for beta branch update.
  - CommonActions.CardAttack will use CalculatedDamageVar if it exists
  - SavedProperty checker will use GetProperties instead of GetDeclaredProperties and adjusted warning
