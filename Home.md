@@ -1,6 +1,19 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v0.2.4
+ - New custom models
+ - bitflag custom enums
+ - ancient path outline method patch
+ - per-card frame material, 
+ - add publicizer
+ - fix healing hook patch for beta 
+ - mod config updates
+ - custom potion model method name changes
+
+v0.2.3
+ - small hotfix for portrait images
+
 v0.2.2
 - log window scaling/zoom, ultrawide/hidpi
 - SavedSpireField
