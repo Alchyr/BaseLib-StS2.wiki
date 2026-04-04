@@ -1,6 +1,17 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v0.2.6
+ - Compatible with both main branch and beta
+ - Config features
+ - Logger uses Godot log to properly get same text as normal log file
+ - CustomSingletonModel
+ - Harmony Patch Dump
+ - csproj setup adjustments
+
+v0.2.5
+ - Hotfixes for 0.2.4
+
 v0.2.4
  - New custom models
  - bitflag custom enums
