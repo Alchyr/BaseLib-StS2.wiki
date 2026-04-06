@@ -1,6 +1,9 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v0.2.7
+ - Minor fixes
+
 v0.2.6
  - Compatible with both main branch and beta
  - Config features
