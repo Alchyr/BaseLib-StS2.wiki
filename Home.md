@@ -1,6 +1,18 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v0.2.9 + v0.3.0 (adjustment)
+ - CustomEventModel, CustomEnchantmentModel
+ - rus loc (Nitablade)
+ - fix missing exceptions in showlog
+ - Archaic Tooth interface (ITranscendenceCard)
+ - ConstructedCardModel improvements
+ - hp overlay bugfix
+
+v0.2.8
+ - Changed and increased logging of patch process.
+ - Health bar previews
+
 v0.2.7
  - Minor fixes
 
