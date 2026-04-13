@@ -1,6 +1,20 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v3.0.2
+ - Bugfixes
+ - Mod config updates
+ - zhs
+ - IAddDumbVariablesToPowerDescription
+ - character selection/randomization enable/disable for custom character
+ - simplified loc
+ - NRestSiteCharacterFactory
+ - Generate enums using hashes for consistent value generation
+ - CustomCalculatedVar classes for arbitrary numbers of calculated variables
+
+v3.0.1
+ - Exists to avoid version issues with version 3.0.0 on nuget
+
 v0.2.9 + v0.3.0 (adjustment)
  - CustomEventModel, CustomEnchantmentModel
  - rus loc (Nitablade)
