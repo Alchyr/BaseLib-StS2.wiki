@@ -1,6 +1,11 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+V3.0.3 - Small one
+ - Adjustments/additions to SimpleLoc
+ - Additional enum gen methods for dynamic enum generation
+ - Sort common actions selection when from draw
+
 v3.0.2
  - Bugfixes
  - Mod config updates
