@@ -1,7 +1,14 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
-V3.0.3 - Small one
+v3.0.4
+ - Purge
+ - IMaxHandSizeModifier
+ - \#\# to disable simplified loc
+ - config attributes rework
+ - bugfixes
+
+v3.0.3 - Small one
  - Adjustments/additions to SimpleLoc
  - Additional enum gen methods for dynamic enum generation
  - Sort common actions selection when from draw
