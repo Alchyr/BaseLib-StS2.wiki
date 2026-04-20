@@ -1,6 +1,24 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v3.0.7
+ - AddedNode SpireField variant for adding a node to a scene
+ - relic image overrides (+yummy cookie)
+ - remove baselib singleton (replace with patches, to avoid affecting modeldb hash)
+ - add modeldb hash display
+ - global card description modifiers (`DescriptionOverrides.CustomizeDescription += delegate`)
+ - DisplayVar
+
+v3.0.6
+ - Log window fixes
+
+v3.0.5
+ - Purge
+ - IMaxHandSizeModifier
+ - \#\# to disable simplified loc
+ - config attributes rework
+ - bugfixes
+
 v3.0.4
  - Purge
  - IMaxHandSizeModifier
