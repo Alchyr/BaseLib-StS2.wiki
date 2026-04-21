@@ -1,6 +1,13 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v3.0.8
+ - Fix desync caused by after card play postfix
+ - fix to scene constructor of AddedNode
+ - allow nullable cardplay in CommonActions.CardBlock
+ - fixes to NodeFactory unique node generation and NEnergyCounterFactory
+ - other small fixes/adjustments
+
 v3.0.7
  - AddedNode SpireField variant for adding a node to a scene
  - relic image overrides (+yummy cookie)
