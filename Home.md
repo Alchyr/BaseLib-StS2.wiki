@@ -1,6 +1,10 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+v3.0.9
+ - Compatibility update.
+ - Console autocomplete adjustment patch
+
 v3.0.8
  - Fix desync caused by after card play postfix
  - fix to scene constructor of AddedNode
