@@ -1,6 +1,12 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 ### Changelog
+V3.1.0
+ - CustomActModel
+ - AsyncMethodCall + AfterCardPlayedPatch rework
+ - inverted temp powers
+ - [ConfigIgnoreRestoreDefaults]
+
 v3.0.9
  - Compatibility update.
  - Console autocomplete adjustment patch
