@@ -1,5 +1,7 @@
 Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
+If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
+
 ### Changelog
 V3.1.0
  - CustomActModel
