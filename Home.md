@@ -3,7 +3,15 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
 ### Changelog
-V3.1.0
+v3.1.1
+ - ModAudio
+ - char selection scroll (Enabled if at least 8 options)
+ - CustomReward, custom messages (networking)
+ - ITomeCard (set specific card for dusty tome instead of default any random non-tooth ancient card)
+ - any-player targeting patch
+ - Fixes: CustomBannerMaterial, simpleloc pluralization, `/` to disable * and $ highlighting in simpleloc, add IsAllowed check on relics options of CustomAncients, content lists are sorted, multiplayer hands renamed (placeholder fix), placeholder transition sfx, placeholder icon outline, StaticHoverTip enum functionality, fix AddedNode when multiple types are added to one node type, add some more convenience methods to ConstructedCardModel
+
+v3.1.0
  - CustomActModel
  - AsyncMethodCall + AfterCardPlayedPatch rework
  - inverted temp powers
