@@ -3,6 +3,11 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
 ### Changelog
+v3.1.2
+ - beta compat
+ - Scrolling for custom run char selection
+ - Fix AnyPlayerCardTargeting for main
+
 v3.1.1
  - ModAudio
  - char selection scroll (Enabled if at least 8 options)
