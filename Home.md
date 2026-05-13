@@ -3,6 +3,17 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
 ### Changelog
+v3.1.3
+ - basic two amount powers
+ - custom targeting (CustomTargetType)
+ - basic CustomRestSiteOption for setting custom image path
+ - fixes/improvements to godot animation support
+ - adjust node conversion to fix some issues
+ - fix maxhandsize patch on beta
+ - calculated var defining shortcuts (MakeCalculated methods in CustomCardModel; see comments)
+ - card reward serialization (for options currently unsupported by basegame serialization)
+ - swap customancient can spawn to check a custom method
+
 v3.1.2
  - beta compat
  - Scrolling for custom run char selection
