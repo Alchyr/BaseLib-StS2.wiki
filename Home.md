@@ -3,6 +3,12 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
 ### Changelog
+v3.1.4
+- beta compat
+- Custom run save data
+- barebones CardModifier class
+- CustomLocTableManager.Register to load additional loc files
+
 v3.1.3
  - basic two amount powers
  - custom targeting (CustomTargetType)
