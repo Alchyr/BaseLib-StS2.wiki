@@ -3,6 +3,11 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
 ### Changelog
+v3.1.5
+- fix some stuff
+- add IRunState support for SavedSpireField
+- some additions to CommonActions
+
 v3.1.4
 - beta compat
 - Custom run save data
