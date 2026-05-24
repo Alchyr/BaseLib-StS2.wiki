@@ -4,7 +4,7 @@ If you're looking for a guide for getting started making a mod, see [here](https
 
 For installation, download the `.zip` or three separate files (.dll, .json, .pck) from the latest [release](https://github.com/Alchyr/BaseLib-StS2/releases) and place them in the `mods` folder. If you download the zip, extract the files.
 
-You will have to make it yourself if you have not already.
+You will have to make the mods folder yourself if you have not already.
 
 Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 
