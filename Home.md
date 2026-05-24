@@ -2,6 +2,16 @@ Wiki is currently being built [here](https://alchyr.github.io/BaseLib-Wiki/)
 
 If you're looking for a guide for getting started making a mod, see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki)
 
+For installation, download the `.zip` or three separate files (.dll, .json, .pck) from the latest [release](https://github.com/Alchyr/BaseLib-StS2/releases) and place them in the `mods` folder. If you download the zip, extract the files.
+
+You will have to make it yourself if you have not already.
+
+Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
+
+Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
+
+Currently, mods are loaded from the mods directory, which is either in your StS 2 install directory (Windows/Linux) or in SlayTheSpire2.app/Contents/MacOS (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the mods folder in the right place and then copy over mods.
+
 ### Changelog
 v3.1.5
 - fix some stuff
