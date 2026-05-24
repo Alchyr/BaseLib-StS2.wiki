@@ -10,8 +10,6 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
-Currently, mods are loaded from the mods directory, which is either in your StS 2 install directory (Windows/Linux) or in SlayTheSpire2.app/Contents/MacOS (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the mods folder in the right place and then copy over mods.
-
 ### Changelog
 v3.1.5
 - fix some stuff
