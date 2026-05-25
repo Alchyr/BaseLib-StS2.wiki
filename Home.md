@@ -11,6 +11,9 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.1.7
+- Small change, adds back death animation playback + wait but with cancellation token added
+
 v3.1.6
 - Bugfixes (mp save loading, ModAudio sfx default volume)
 
