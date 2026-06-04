@@ -11,6 +11,11 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.2.0
+- Async patch fix (Closes #262)
+- Character select sorting utility
+- Fix custom calculated var calculation in relics/powers to take into account base and mult vars
+
 v3.1.9
 - Rewrite AsyncMethodCall to fix some issues
 - Add extension on ModelDb to get CardModifier instance (requires language level 14 to use, otherwise can call `CardModifier.Get`
