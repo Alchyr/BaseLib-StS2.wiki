@@ -12,7 +12,7 @@ Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
 v3.2.0
-- Async patch fix (Closes #262)
+- Async patch fix
 - Character select sorting utility
 - Fix custom calculated var calculation in relics/powers to take into account base and mult vars
 
