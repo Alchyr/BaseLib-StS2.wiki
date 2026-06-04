@@ -11,6 +11,15 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.1.9
+- Rewrite AsyncMethodCall to fix some issues (closes #235)
+- Add extension on ModelDb to get CardModifier instance (requires language level 14 to use, otherwise can call `CardModifier.Get`
+- MoveBuilder helper for defining monster moves
+- Bugfixes/additional model type support for temporary power model (closes #254)
+- Add uid:// and user:// path support to some methods (closes #260)
+- SeenByDefault property on custom pools
+- Fix scene conversion registration for CustomMonsterModel
+
 v3.1.8
 - main branch compatibility
 - LockedOption shortcut in CustomEventModel
