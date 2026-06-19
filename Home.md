@@ -11,6 +11,14 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.3.0
+ - New update compatibility
+ - additional common rewards types
+ - CustomCalculatedVars work on additional types
+ - additions to CardModifier
+ - improve log window performance
+ - bugfixes
+
 v3.2.1
 - ITrashHeapCard/ITrashHeapRelic
 - MultiPileCardSelect
