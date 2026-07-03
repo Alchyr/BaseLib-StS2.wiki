@@ -11,6 +11,16 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.3.4
+- Compatibility for CustomTemporaryPower on main branch when compiling against beta branch
+
+v3.3.3
+- Beta compat
+- option to auto-clone spirefields on models. Call `.CopyOnClone` on the SpireField when instantiating it.
+- fix custom target autoplay
+- bugfixes
+- Temporary issue: patch fixing CustomPool serialization for card rewards is disabled, due to this property being removed entirely on beta branch.
+
 v3.3.1, v3.3.2
  - Bugfixes
 
