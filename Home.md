@@ -11,6 +11,10 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.3.5
+* small bugfixes
+* restore CustomCardPool card reward serialization on main branch
+
 v3.3.4
 - Compatibility for CustomTemporaryPower on main branch when compiling against beta branch
 
