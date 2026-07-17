@@ -11,6 +11,18 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.3.7
+- Card play destination patch fixes
+- Japanese loc
+
+v3.3.6
+- beta compat
+- what mod
+- healthbar forecast features/fixes
+- scry
+- mod config save/load adjustments
+- wip custom resources
+
 v3.3.5
 * small bugfixes
 * restore CustomCardPool card reward serialization on main branch
