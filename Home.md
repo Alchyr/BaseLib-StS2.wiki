@@ -11,6 +11,15 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.4.0
+- Beta compat
+- card type text modifiers
+- show multiple starting relic in char select
+- add custom chars to stats screen
+- smaller fixes
+
+
+
 v3.3.7
 - Card play destination patch fixes
 - Japanese loc
