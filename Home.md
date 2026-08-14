@@ -11,6 +11,13 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.4.5
+ - linked rewards
+ - custom credits
+ - common reward fixes
+ - beta compat
+ - other small fixes
+
 v3.4.1-3.4.4
 - additional beta compatibility cleanup
 
