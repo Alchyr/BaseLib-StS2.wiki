@@ -11,6 +11,24 @@ Windows/Linux: `steamapps/common/Slay the Spire 2/mods`
 Mac: `SlayTheSpire2.app/Contents/MacOS/mods`
 
 ### Changelog
+v3.4.10
+* minimum game version is now 0.111.1
+* fixes
+* option to serialize config properties instead of using string conversion (ConfigSerializeAttribute)
+* CustomResourceSpentEntry for combat history
+* ignore null message service when unregistering messages (when continuing run from menu)
+* change compatibility to remove compatibility helper mod
+* adjust config menu to prevent crashes due to duplicate names
+* arabic loc
+* show keyboard hotkey in mod config menu
+* allow PoolAttribute to specify pool by full type name and skip if not found
+* add default position method for custom pile transitions when no card model is provided
+* make using selection screen prompt not crash for custom card models missing this loc
+* exclude duplicate potions in character pools from potion lab
+
+v3.4.6-9
+ - mostly small fixes and compatibility updates
+
 v3.4.5
  - linked rewards
  - custom credits
